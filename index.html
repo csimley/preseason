@@ -44,6 +44,9 @@ a{color:inherit}
 .chip.sun{background:transparent;border:1.5px dashed rgba(255,255,255,.35);opacity:.85}
 .chip.sun b,.chip.game b{font-size:17px;padding:2px 0 3px}
 .chip.game{background:rgba(255,255,255,.18)}
+.chip.test{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.28)}
+.chip.test b{font-size:19px;padding:1px 0 2px}
+.day.test .num{font-size:clamp(72px,16vw,128px)}
 .chip[aria-current="page"]{background:#fff;color:var(--turf)}
 @media (prefers-color-scheme: dark){.chip[aria-current="page"]{color:#12301F}}
 .chip.is-today::after{content:"";position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;background:#FF5A6E;box-shadow:0 0 0 2px var(--turf)}
@@ -130,10 +133,10 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
 <body>
 <div class="top">
   <div class="bar">
-    <a class="brand" href="#">Antler preseason<small>Elkhorn Boys Soccer · Mar 1–18, 2027</small></a>
+    <a class="brand" href="#">Antler preseason<small>Elkhorn Boys Soccer · Feb 22–Mar 18, 2027</small></a>
     <a class="reflink" href="#reference">Plan and reference</a>
   </div>
-  <nav class="strip" aria-label="Practice days"><a class="chip" href="#day-1" data-day="1" data-date="2027-03-01"><b>1</b><small>Mon 3/1</small></a><a class="chip" href="#day-2" data-day="2" data-date="2027-03-02"><b>2</b><small>Tue 3/2</small></a><a class="chip" href="#day-3" data-day="3" data-date="2027-03-03"><b>3</b><small>Wed 3/3</small></a><a class="chip" href="#day-4" data-day="4" data-date="2027-03-04"><b>4</b><small>Thu 3/4</small></a><a class="chip" href="#day-5" data-day="5" data-date="2027-03-05"><b>5</b><small>Fri 3/5</small></a><a class="chip" href="#day-6" data-day="6" data-date="2027-03-06"><b>6</b><small>Sat 3/6</small></a><a class="chip sun" href="#sunday" data-date="2027-03-07"><b>Sun</b><small>3/7 optional</small></a><a class="chip" href="#day-7" data-day="7" data-date="2027-03-08"><b>7</b><small>Mon 3/8</small></a><a class="chip" href="#day-8" data-day="8" data-date="2027-03-09"><b>8</b><small>Tue 3/9</small></a><a class="chip" href="#day-9" data-day="9" data-date="2027-03-10"><b>9</b><small>Wed 3/10</small></a><a class="chip" href="#day-10" data-day="10" data-date="2027-03-11"><b>10</b><small>Thu 3/11</small></a><a class="chip" href="#day-11" data-day="11" data-date="2027-03-12"><b>11</b><small>Fri 3/12</small></a><a class="chip" href="#day-12" data-day="12" data-date="2027-03-13"><b>12</b><small>Sat 3/13</small></a><a class="chip sun" href="#sunday" data-date="2027-03-14"><b>Sun</b><small>3/14 optional</small></a><a class="chip" href="#day-13" data-day="13" data-date="2027-03-15"><b>13</b><small>Mon 3/15</small></a><a class="chip" href="#day-14" data-day="14" data-date="2027-03-16"><b>14</b><small>Tue 3/16</small></a><a class="chip" href="#day-15" data-day="15" data-date="2027-03-17"><b>15</b><small>Wed 3/17</small></a><a class="chip game" href="#d15-game" data-date="2027-03-18"><b>Game</b><small>Thu 3/18</small></a></nav>
+  <nav class="strip" aria-label="Practice days"><a class="chip test" href="#test-1" data-day="T1" data-date="2027-02-22"><b>T1</b><small>Mon 2/22</small></a><a class="chip test" href="#test-2" data-day="T2" data-date="2027-02-23"><b>T2</b><small>Tue 2/23</small></a><a class="chip test" href="#test-3" data-day="T3" data-date="2027-02-24"><b>T3</b><small>Wed 2/24</small></a><a class="chip test" href="#test-4" data-day="T4" data-date="2027-02-25"><b>T4</b><small>Thu 2/25</small></a><a class="chip test" href="#test-5" data-day="T5" data-date="2027-02-26"><b>T5</b><small>Fri 2/26</small></a><a class="chip test" href="#test-6" data-day="T6" data-date="2027-02-27"><b>T6</b><small>Sat 2/27</small></a><a class="chip" href="#day-1" data-day="1" data-date="2027-03-01"><b>1</b><small>Mon 3/1</small></a><a class="chip" href="#day-2" data-day="2" data-date="2027-03-02"><b>2</b><small>Tue 3/2</small></a><a class="chip" href="#day-3" data-day="3" data-date="2027-03-03"><b>3</b><small>Wed 3/3</small></a><a class="chip" href="#day-4" data-day="4" data-date="2027-03-04"><b>4</b><small>Thu 3/4</small></a><a class="chip" href="#day-5" data-day="5" data-date="2027-03-05"><b>5</b><small>Fri 3/5</small></a><a class="chip" href="#day-6" data-day="6" data-date="2027-03-06"><b>6</b><small>Sat 3/6</small></a><a class="chip sun" href="#sunday" data-date="2027-03-07"><b>Sun</b><small>3/7 optional</small></a><a class="chip" href="#day-7" data-day="7" data-date="2027-03-08"><b>7</b><small>Mon 3/8</small></a><a class="chip" href="#day-8" data-day="8" data-date="2027-03-09"><b>8</b><small>Tue 3/9</small></a><a class="chip" href="#day-9" data-day="9" data-date="2027-03-10"><b>9</b><small>Wed 3/10</small></a><a class="chip" href="#day-10" data-day="10" data-date="2027-03-11"><b>10</b><small>Thu 3/11</small></a><a class="chip" href="#day-11" data-day="11" data-date="2027-03-12"><b>11</b><small>Fri 3/12</small></a><a class="chip" href="#day-12" data-day="12" data-date="2027-03-13"><b>12</b><small>Sat 3/13</small></a><a class="chip sun" href="#sunday" data-date="2027-03-14"><b>Sun</b><small>3/14 optional</small></a><a class="chip" href="#day-13" data-day="13" data-date="2027-03-15"><b>13</b><small>Mon 3/15</small></a><a class="chip" href="#day-14" data-day="14" data-date="2027-03-16"><b>14</b><small>Tue 3/16</small></a><a class="chip" href="#day-15" data-day="15" data-date="2027-03-17"><b>15</b><small>Wed 3/17</small></a><a class="chip game" href="#d15-game" data-date="2027-03-18"><b>Game</b><small>Thu 3/18</small></a></nav>
   <div class="groups" role="group" aria-label="Show plans for">
     <button type="button" data-g="all" aria-pressed="true">All</button>
     <button type="button" data-g="V" aria-pressed="false">Varsity</button>
@@ -142,7 +145,680 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
   </div>
 </div>
 <main>
-<article class="day" id="day-1" data-day="1" data-date="2027-03-01" hidden>
+<article class="day test" id="test-1" data-day="T1" data-date="2027-02-22" data-label="Testing week, day 1" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T1</div><div class="hero-text"><p class="when">Mon Feb 22<span class="today-flag">Today</span></p><h1>Testing: Speed and Power</h1><div class="lead"><p>Day 1 of the pre-season testing week. Speed and power go first, on the freshest legs of the week after Sunday’s rest. Testing replaces after-school lifting and running all week; these scores feed the tryout rubric on March 1.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t1-at-a-glance">Glance</a><a class="jump" data-g="" href="#t1-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t1-stations">Stations</a><a class="jump" data-g="" href="#t1-notes">Notes</a></nav><section id="t1-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>3:30–5:00</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Track and soccer field</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>4 groups of 10, four 15-minute stations</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>10- and 40-yard dash, pro agility, vertical jump, broad jump, height and weight</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Coach Simley (head)</td>
+<td>Sprint station: timing gates and recording</td>
+</tr>
+<tr>
+<td>Coach Jackson</td>
+<td>Sprint station: starter</td>
+</tr>
+<tr>
+<td>Coach Kory</td>
+<td>Pro agility station</td>
+</tr>
+<tr>
+<td>Coach Dally</td>
+<td>Jumps station</td>
+</tr>
+<tr>
+<td>Coach Adam</td>
+<td>Standardized warm-up, then measure-and-recover station</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>4 timing gates (3 on the sprint, 1 on pro agility), jump mat, tape measure and floor tape for the broad jump, scale and stadiometer, cones, 4 clipboards with station sheets</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t1-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3:30–3:40</td>
+<td>Check-in and groups</td>
+</tr>
+<tr>
+<td>3:40–3:55</td>
+<td>Standardized warm-up with build-up sprints</td>
+</tr>
+<tr>
+<td>3:55–4:10</td>
+<td>Rotation 1</td>
+</tr>
+<tr>
+<td>4:12–4:27</td>
+<td>Rotation 2</td>
+</tr>
+<tr>
+<td>4:29–4:44</td>
+<td>Rotation 3</td>
+</tr>
+<tr>
+<td>4:46–5:00</td>
+<td>Rotation 4</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t1-stations" class="sec" data-g=""><h2>Stations</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Coach</th>
+<th>Tests and trials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sprint</td>
+<td>Simley, Jackson</td>
+<td>Gates at 0, 10 and 40 yards on the track straightaway, so one run gives both times. Standing start 0.5 m behind the first gate. 3 trials, about 5 minutes’ rest between a player’s runs.</td>
+</tr>
+<tr>
+<td>Pro agility</td>
+<td>Kory</td>
+<td>Fourth gate on the center line. 2 trials each direction.</td>
+</tr>
+<tr>
+<td>Jumps</td>
+<td>Dally</td>
+<td>Vertical on the jump mat (3 attempts), then broad jump (3 attempts).</td>
+</tr>
+<tr>
+<td>Measure and recover</td>
+<td>Adam</td>
+<td>Height and weight, then mobility. This is the rest station.</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t1-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>Groups always move Jumps → Sprint → Measure → Agility, so every group rests between its two running stations.</li>
+<li>Use the same surfaces as the December baseline.</li>
+<li>Weather: if the track is out, swap Monday and Tuesday. Speed testing still lands two days before the bleep test.</li>
+<li>Testing replaces after-school lifting and running all week.</li>
+<li>Group A lifts light upper body only, Tuesday and Thursday, in class. No lower-body lifting.</li>
+<li>No player does two maximal endurance tests within 48 hours, makeups included.</li>
+<li>Same standardized warm-up every day.</li>
+<li>Each station coach gets a clipboard sheet with his group’s names. Collect them at 5:00 and enter results that night.</li>
+</ul></section></article><article class="day test" id="test-2" data-day="T2" data-date="2027-02-23" data-label="Testing week, day 2" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T2</div><div class="hero-text"><p class="when">Tue Feb 23<span class="today-flag">Today</span></p><h1>Testing: Dribbling, Passing, Upper Body</h1><div class="lead"><p>A low-load day for the legs: the dribbling and passing tests from the technical evaluation, plus push-ups and pull-ups.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t2-at-a-glance">Glance</a><a class="jump" data-g="" href="#t2-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t2-stations">Stations</a><a class="jump" data-g="" href="#t2-notes">Notes</a></nav><section id="t2-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>3:30–4:58</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Main Gym and weight room</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>5 groups of 8, five 12-minute stations</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Foot Speed, Quick Touch, Attack Dribbling, Sharp Turns, Master Dribbling (both feet), Control Passing and Perfect Passing (both feet), push-ups, pull-ups</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Coach Simley (head)</td>
+<td>Wall passing station</td>
+</tr>
+<tr>
+<td>Coach Adam</td>
+<td>Touch speed station</td>
+</tr>
+<tr>
+<td>Coach Kory</td>
+<td>1v1 and turns station</td>
+</tr>
+<tr>
+<td>Coach Dally</td>
+<td>Master Dribbling station</td>
+</tr>
+<tr>
+<td>Coach Jackson</td>
+<td>Upper-body station</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>One ball per player, discs for two dribbling courses at each dribbling station, tape for four wall-passing lanes, stopwatches, pull-up bars, 5 clipboards</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t2-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3:30–3:40</td>
+<td>Check-in</td>
+</tr>
+<tr>
+<td>3:40–3:50</td>
+<td>Ball warm-up</td>
+</tr>
+<tr>
+<td>3:50–4:02</td>
+<td>Rotation 1</td>
+</tr>
+<tr>
+<td>4:04–4:16</td>
+<td>Rotation 2</td>
+</tr>
+<tr>
+<td>4:18–4:30</td>
+<td>Rotation 3</td>
+</tr>
+<tr>
+<td>4:32–4:44</td>
+<td>Rotation 4</td>
+</tr>
+<tr>
+<td>4:46–4:58</td>
+<td>Rotation 5</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t2-stations" class="sec" data-g=""><h2>Stations</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Coach</th>
+<th>Tests and trials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Touch speed</td>
+<td>Adam</td>
+<td>Foot Speed and Quick Touch. Four players at once with partners counting. Best of 2.</td>
+</tr>
+<tr>
+<td>1v1 and turns</td>
+<td>Kory</td>
+<td>Attack Dribbling and Sharp Turns on two courses side by side.</td>
+</tr>
+<tr>
+<td>Master Dribbling</td>
+<td>Dally</td>
+<td>Strong foot, then weak foot, on two courses.</td>
+</tr>
+<tr>
+<td>Wall passing</td>
+<td>Simley</td>
+<td>Control Passing and Perfect Passing, strong and weak foot, four wall lanes.</td>
+</tr>
+<tr>
+<td>Upper body</td>
+<td>Jackson</td>
+<td>Push-ups (1 min) and pull-ups (1 min). Half the group does each, then they swap, so arms recover between tests.</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t2-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>Group A lifts light upper body only in class today.</li>
+</ul></section></article><article class="day test" id="test-3" data-day="T3" data-date="2027-02-24" data-label="Testing week, day 3" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T3</div><div class="hero-text"><p class="when">Wed Feb 24<span class="today-flag">Today</span></p><h1>Testing: Juggling and the Bleep Test</h1><div class="lead"><p>Juggling first, then the bleep test to finish. The bleep test is a maximal aerobic effort, so nothing comes after it.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t3-at-a-glance">Glance</a><a class="jump" data-g="" href="#t3-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t3-stations">Stations</a><a class="jump" data-g="" href="#t3-notes">Notes</a></nav><section id="t3-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>3:30–4:53</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Main Gym (the bleep test moves to the field if it’s calm)</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>Whole group, then two bleep test waves of 20</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Pro Juggling (head, strong foot, weak foot), Juggling Record (best of 3), bleep test</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Coach Simley (head)</td>
+<td>Bleep test audio and start</td>
+</tr>
+<tr>
+<td>Coaches Dally and Kory</td>
+<td>Bleep test line judges</td>
+</tr>
+<tr>
+<td>Coaches Adam and Jackson</td>
+<td>Recording</td>
+</tr>
+<tr>
+<td>All coaches</td>
+<td>Witness juggling scores at or above the varsity standard</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>One ball per pair, bleep test audio and a speaker, cones to mark 20 m lanes, partner count sheets, 5 clipboards</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t3-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3:30–3:40</td>
+<td>Check-in</td>
+</tr>
+<tr>
+<td>3:40–3:50</td>
+<td>Ball warm-up</td>
+</tr>
+<tr>
+<td>3:50–4:15</td>
+<td>Juggling block: players in pairs, one juggles while the other counts. Pro Juggling, then the Juggling Record (best of 3).</td>
+</tr>
+<tr>
+<td>4:15–4:20</td>
+<td>Bleep test warm-up</td>
+</tr>
+<tr>
+<td>4:20–4:35</td>
+<td>Bleep test, wave 1 (20 players; partners count shuttles)</td>
+</tr>
+<tr>
+<td>4:38–4:53</td>
+<td>Bleep test, wave 2 (partners switch)</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t3-stations" class="sec" data-g=""><h2>Stations</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Coach</th>
+<th>Tests and trials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bleep test</td>
+<td>All five coaches</td>
+<td>One runs the audio, two judge the lines, two record. A runner is done after missing the line on two consecutive beeps.</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t3-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>Wind changes bleep results a lot: run it on the field only if it’s calm.</li>
+<li>If the gym can’t fit 20 lanes, run three waves starting at 4:10.</li>
+</ul></section></article><article class="day test" id="test-4" data-day="T4" data-date="2027-02-25" data-label="Testing week, day 4" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T4</div><div class="hero-text"><p class="when">Thu Feb 25<span class="today-flag">Today</span></p><h1>Testing: Striking and Control</h1><div class="lead"><p>A low-intensity day on purpose, so legs recover from the bleep test before Friday’s Cooper run. This also replaces the winter technical program’s at-home final test.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t4-at-a-glance">Glance</a><a class="jump" data-g="" href="#t4-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t4-stations">Stations</a><a class="jump" data-g="" href="#t4-notes">Notes</a></nav><section id="t4-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>3:30–5:00</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Soccer field</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>4 groups of 10, four 15-minute stations, plus a makeup station</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Pure Strike (both feet), Curved Strike (both feet), Free Kick Placement, Total Control</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Coach Simley (head)</td>
+<td>Free kick station</td>
+</tr>
+<tr>
+<td>Coach Kory</td>
+<td>Pure Strike station</td>
+</tr>
+<tr>
+<td>Coach Adam</td>
+<td>Curved Strike station</td>
+</tr>
+<tr>
+<td>Coach Dally</td>
+<td>Total Control station</td>
+</tr>
+<tr>
+<td>Coach Jackson</td>
+<td>Makeup station for Tuesday’s tests</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>Goals with targets for the striking tests, balls, cones, a wall and markers for Tuesday makeups, 5 clipboards</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t4-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3:30–3:40</td>
+<td>Check-in and groups</td>
+</tr>
+<tr>
+<td>3:40–3:55</td>
+<td>Ball warm-up</td>
+</tr>
+<tr>
+<td>3:55–4:10</td>
+<td>Rotation 1</td>
+</tr>
+<tr>
+<td>4:12–4:27</td>
+<td>Rotation 2</td>
+</tr>
+<tr>
+<td>4:29–4:44</td>
+<td>Rotation 3</td>
+</tr>
+<tr>
+<td>4:46–5:00</td>
+<td>Rotation 4</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t4-stations" class="sec" data-g=""><h2>Stations</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Coach</th>
+<th>Tests and trials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pure Strike</td>
+<td>Kory</td>
+<td>Strong foot, then weak foot.</td>
+</tr>
+<tr>
+<td>Curved Strike</td>
+<td>Adam</td>
+<td>Strong foot, then weak foot.</td>
+</tr>
+<tr>
+<td>Free kicks</td>
+<td>Simley</td>
+<td>Free Kick Placement.</td>
+</tr>
+<tr>
+<td>Total Control</td>
+<td>Dally</td>
+<td>Control out of the air.</td>
+</tr>
+<tr>
+<td>Makeup station</td>
+<td>Jackson</td>
+<td>Anyone who missed Tuesday’s tests.</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t4-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>Group A lifts light upper body only in class today.</li>
+<li>Weather: if the field is snowed out, striking moves to Saturday.</li>
+</ul></section></article><article class="day test" id="test-5" data-day="T5" data-date="2027-02-26" data-label="Testing week, day 5" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T5</div><div class="hero-text"><p class="when">Fri Feb 26<span class="today-flag">Today</span></p><h1>Testing: Cooper Run</h1><div class="lead"><p>The Cooper run comes 48 hours after the bleep test, so players aren’t running two maximal endurance tests on tired legs. Chess runs as usual first.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t5-at-a-glance">Glance</a><a class="jump" data-g="" href="#t5-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t5-notes">Notes</a></nav><section id="t5-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>4:15–4:53</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Track (chess 3:30–4:15 in Room B001 first)</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>Two waves of 20</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Cooper run: as far as possible in 12 minutes</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Coach Simley (head)</td>
+<td>Start line: time calls at 4, 8 and 12 minutes</td>
+</tr>
+<tr>
+<td>Assistants</td>
+<td>Spread around the track, checking partner lap counts and marking final spots</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>Cones every 100 m, stopwatch, whistle, partner lap sheets, clipboards</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t5-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4:15–4:25</td>
+<td>Warm-up at the track</td>
+</tr>
+<tr>
+<td>4:25–4:37</td>
+<td>Cooper run, wave 1</td>
+</tr>
+<tr>
+<td>4:41–4:53</td>
+<td>Cooper run, wave 2</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t5-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>A cone every 100 m so quarter laps are easy to count. Partners count laps.</li>
+<li>At the 12:00 whistle runners stop where they are, and partners mark their spot.</li>
+<li>Post Saturday’s makeup list Friday night.</li>
+</ul></section></article><article class="day test" id="test-6" data-day="T6" data-date="2027-02-27" data-label="Testing week, day 6" data-am="1" hidden>
+<header class="hero"><div class="num" aria-hidden="true">T6</div><div class="hero-text"><p class="when">Sat Feb 27<span class="today-flag">Today</span></p><h1>Testing Makeups</h1><div class="lead"><p>Makeups only, for anyone who missed a test. Speed and power first, endurance last. Saturday is also the weather backup for Monday’s speed tests, Thursday’s striking and Friday’s Cooper run.</p>
+</div></div></header>
+<div class="now" aria-live="polite"></div>
+<nav class="jumps" aria-label="Sections"><a class="jump" data-g="" href="#t6-at-a-glance">Glance</a><a class="jump" data-g="" href="#t6-practice-timeline">Timeline</a><a class="jump" data-g="" href="#t6-notes">Notes</a></nav><section id="t6-at-a-glance" class="sec" data-g=""><h2>At a glance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time</td>
+<td>9:00–10:55</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Track and soccer field</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td>Players on the makeup list</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Any missed test; one maximal endurance test per player</td>
+</tr>
+<tr>
+<td>Intensity</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>All coaches</td>
+<td>Run whichever stations the makeup list needs</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>Everything from the week: timing gates, jump mat, balls, cones, bleep test audio, clipboards</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t6-practice-timeline" class="sec" data-g=""><h2>Practice timeline</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9:00–9:10</td>
+<td>Check-in</td>
+</tr>
+<tr>
+<td>9:10–9:25</td>
+<td>Warm-up</td>
+</tr>
+<tr>
+<td>9:25–9:55</td>
+<td>Speed and power makeups</td>
+</tr>
+<tr>
+<td>9:55–10:30</td>
+<td>Technical and upper-body makeups</td>
+</tr>
+<tr>
+<td>10:30–10:55</td>
+<td>Endurance makeups: one maximal endurance test per player</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="t6-notes" class="sec" data-g=""><h2>Notes and rules</h2>
+<ul>
+<li>A player who missed both endurance tests does the bleep test. His Cooper result stays blank this cycle.</li>
+<li>Collect every clipboard and enter results into the evaluation workbooks before March 1.</li>
+</ul></section></article><article class="day" id="day-1" data-day="1" data-date="2027-03-01" hidden>
 <header class="hero"><div class="num" aria-hidden="true">1</div><div class="hero-text"><p class="when">Mon Mar 1<span class="today-flag">Today</span></p><h1>Tryout: Ball and Routines</h1><div class="lead"><p>Day 1 teaches how we train: the Antler Warm-up, our block routines, four technical stations, a 1v1 ladder, and 2v2 games. Physical testing is done the week before the season, so those scores go straight onto the rubric. All 40 players train together; Coaches Simley, Dally, Kory, and Adam each own 10 pinnie numbers per activity and rotate.</p>
 </div></div></header>
 <div class="now" aria-live="polite"></div>
@@ -4114,7 +4790,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
 <li><strong>Tonight:</strong> rest, hydrate, sleep. Optional: rewatch Video 18 (The Sideline Guide).</li>
 </ul></section></article>
 <article class="day" id="reference" hidden><header class="hero ref"><div class="hero-text"><p class="when">Whole preseason</p><h1>Plan and reference</h1><div class="lead"><p>The calendar, group goals, field sharing, the tryout rubric, the drill library, the optional Sunday workout, and the equipment and checklists.</p></div></div></header><nav class="jumps" aria-label="Sections"><a class="jump" href="#ref-overview">Overview</a><a class="jump" href="#ref-calendar-at-a-glance">Calendar</a><a class="jump" href="#sunday">Sunday workout</a><a class="jump" href="#ref-group-objectives">Group goals</a><a class="jump" href="#ref-field-sharing-and-session-structure">Field sharing</a><a class="jump" href="#ref-tryout-evaluation-rubric">Tryout evaluation rubric</a><a class="jump" href="#ref-drill-library">Drill library</a><a class="jump" href="#ref-load-equipment-and-checklists">Load &amp; equipment</a></nav><section id="ref-overview" class="sec"><h2>Overview</h2>
-<p>Fifteen practices take all 40 players from tryouts on Monday, March 1, 2027 to the first game on Thursday, March 18: 3 tryout days, 9 group training days, and 3 game-week days. Sundays (March 7 and 14) are off.</p>
+<p>Fifteen practices take all 40 players from tryouts on Monday, March 1, 2027 to the first game on Thursday, March 18: 3 tryout days, 9 group training days, and 3 game-week days. Sundays (March 7 and 14) are off. Before that, the pre-season testing week (February 22–27) runs every technical and physical test, so tryout rubrics start with real scores.</p>
 <p>Every day has one theme drawn from the Antler Soccer Academy series, and all three groups train that same theme at their own level. Varsity, JV, and reserve players hear the same words on the same day, which is the whole point of the series: one program, one language.</p>
 <p><strong>How the plan is built</strong></p>
 <ul>
@@ -4148,6 +4824,60 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>T1</td>
+<td>Mon Feb 22</td>
+<td>Testing</td>
+<td>10- and 40-yard dash, pro agility, vertical jump, broad jump, height and weight</td>
+<td>–</td>
+<td>High</td>
+<td>Track and soccer field</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>Tue Feb 23</td>
+<td>Testing</td>
+<td>Foot Speed, Quick Touch, Attack Dribbling, Sharp Turns, Master Dribbling (both feet), Control Passing and Perfect Passing (both feet), push-ups, pull-ups</td>
+<td>–</td>
+<td>Low</td>
+<td>Main Gym and weight room</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>Wed Feb 24</td>
+<td>Testing</td>
+<td>Pro Juggling (head, strong foot, weak foot), Juggling Record (best of 3), bleep test</td>
+<td>–</td>
+<td>High</td>
+<td>Main Gym (the bleep test moves to the field if it’s calm)</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>Thu Feb 25</td>
+<td>Testing</td>
+<td>Pure Strike (both feet), Curved Strike (both feet), Free Kick Placement, Total Control</td>
+<td>–</td>
+<td>Low</td>
+<td>Soccer field</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>Fri Feb 26</td>
+<td>Testing</td>
+<td>Cooper run: as far as possible in 12 minutes</td>
+<td>–</td>
+<td>High</td>
+<td>Track (chess 3:30–4:15 in Room B001 first)</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>Sat Feb 27</td>
+<td>Testing</td>
+<td>Any missed test; one maximal endurance test per player</td>
+<td>–</td>
+<td>As needed</td>
+<td>Track and soccer field</td>
+</tr>
 <tr>
 <td>1</td>
 <td>Mon Mar 1</td>
@@ -4871,13 +5601,13 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
     const chip = art.id==='reference' ? (target==='sunday'? $$('.chip.sun').find(c=>c.dataset.date>=todayISO())||$('.chip.sun') : null) : $(`.chip[data-day="${art.dataset.day}"]`);
     if(chip){ chip.setAttribute('aria-current','page'); chip.scrollIntoView({inline:'center',block:'nearest'}); }
     if(el!==art) requestAnimationFrame(()=>el.scrollIntoView()); else window.scrollTo(0,0);
-    document.title = (art.id==='reference'?'Plan and reference':'Day '+art.dataset.day)+' · Antler preseason';
+    document.title = (art.id==='reference'?'Plan and reference':(art.dataset.label||'Day '+art.dataset.day))+' · Antler preseason';
     tick();
   }
   window.addEventListener('hashchange',show);
 
   // live practice clock
-  const parseT=s=>{const m=s.match(/(\d{1,2}):(\d{2})/); if(!m) return null; let h=+m[1]; if(h<12) h+=12; return h*60+(+m[2]);};
+  const parseT=(s,am)=>{const m=s.match(/(\d{1,2}):(\d{2})/); if(!m) return null; let h=+m[1]; if(h<12 && !(am && h>=7)) h+=12; return h*60+(+m[2]);};
   function blocksFor(art){
     const out=[];
     const pick=(tr,cols)=>{ // text for current group
@@ -4899,7 +5629,7 @@ footer{max-width:1080px;margin:0 auto;padding:20px 16px 40px;color:var(--muted);
       const tb=sec.querySelector('table'); if(!tb) return;
       $$('tbody tr',tb).forEach(tr=>{
         const first=tr.cells[0].textContent.trim(); const rng=first.match(/(\d{1,2}:\d{2})(?:\s*[–-]\s*(\d{1,2}:\d{2}))?/);
-        if(!rng) return; const s=parseT(rng[1]); const e=rng[2]?parseT(rng[2]):null;
+        if(!rng) return; const am=art.dataset.am==='1'; const s=parseT(rng[1],am); const e=rng[2]?parseT(rng[2],am):null;
         out.push({s,e,tr,txt:pick(tr), sc:/^Strength/.test(h)});
       });
     });
